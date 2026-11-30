@@ -73,3 +73,19 @@ jobs:
           npx vite preview --port 4200 --strictPort > preview.log 2>&1 &
           for attempt in $(seq 1 30); do curl -sf http://localhost:4200/ > /dev/null && break; sleep 1; done
           npm run -s phone:check
+
+  canvas:
+    name: Canvas
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: canvas
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: canvas/package-lock.json
+      - run: npm ci
+      - run: npm run build

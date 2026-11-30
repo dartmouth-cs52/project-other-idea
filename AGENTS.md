@@ -15,6 +15,7 @@ Three npm packages, each with its own `package.json` and lockfile. Install each 
   - `test`: unit tests (`test/*.test.ts`) and the browser suites (`test/browser`, `test/widget`).
   - `eval`: the benchmark. `demo`: a small app to try the widget on.
 - **`web/`** is joinhaptic.com, the dashboard, and the Worker behind them (`web/worker`). It has its own [AGENTS.md](web/AGENTS.md). Read it before writing any Next.js code: this version differs from the one you know.
+- **`canvas/`** is a spatial file system on an infinite canvas, a demo for trying Haptic on a product like FileMap's. Plain TypeScript and Vite, no framework. Its [README](canvas/README.md) says how it is built and how to run it under Haptic.
 - **`testbed/`** is Northpine, the stress-test app and live demo. It has its own [AGENTS.md](testbed/AGENTS.md), with its rules and the names of the traps it sets.
 
 - **`mac/`** is not an npm package. It is a Swift package for macOS 13 and later: Haptic for native Mac apps. [docs/mac.md](docs/mac.md) and [docs/mac-northpine.md](docs/mac-northpine.md) describe it.
